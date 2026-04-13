@@ -1,0 +1,22 @@
+.headers{
+  background-color:  #c2f929;;
+  width: 100%;
+  display: grid ;
+  grid-template-columns: 1fr 1fr;
+  justify-content: center;
+}
+.info{
+  text-align: center;
+}
+.buttons{
+  padding-left: 5px;
+  padding-right: 50px;
+}
+.allbuttons{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style-type: none;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: 700;
+}
