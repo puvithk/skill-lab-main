@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        #jerry {
+            position: relative;
+            width: 100%;
+            height: 200px;
+            
+        }
+        #animated-img {
+            position: absolute;
+            left: 0;
+            transition: transform 2s ease-in-out;
+        }
+        .move-right {
+            transform: translateX(400%);
+        }
+        .tom{
+            height: 200px;
+           
+        }
+        #newtom{
+            width: 200px;
+            -webkit-transform: scaleX(-1);
+            transform: scaleX(-1);
+            object-fit: contain;
+        }
+    </style>
+</head>
+<body>
+    <div id="jerry">
+        <img id="animated-img" src="/newhtml/kisspng-jerry-mouse-tom-cat-tom-and-jerry-cartoon-cartoon-collection-5b3be165b257c1.7682691415306509817305.png" alt="Jerry" width="200">
+    
+    </div>
+   
+    <div class="tom">
+        <button onclick="moveImage()">Move Image</button>
+        <img id="newtom" src="/newhtml/5a36ff661d0d43.704302201513553766119.png" alt="">
+    </div>
+    <script>
+        function moveImage() {
+            const img = document.getElementById('animated-img');
+            img.classList.toggle('move-right');
+        }
+    </script>
+</body>
+</html>

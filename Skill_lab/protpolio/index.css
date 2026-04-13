@@ -1,0 +1,235 @@
+.text-white{
+    color: white;
+    
+}
+.text-4xl{
+    font-size: 28px;
+}
+.font-extrabold{
+    font-weight: 900;
+}
+.text-darkred{
+    color: #b630d7;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    border-right: #F0F0F0 2px solid;
+    animation: tyingani 5s infinite;
+}
+body{
+    margin: 0 0 0 0 ;
+   
+}
+@keyframes typingani {
+    0%{
+        width: fit-content;
+    }
+    100%{
+        width: 0px;
+    }
+}
+.MYname{
+    font-family:'Arial';
+    color:#37415a;
+    text-align:center;  
+    padding:1% 0;
+    font-weight: 900;
+}
+.home{
+    height: 100vh;
+    background-image: url('pexels-bahram-jamalov-1240480.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    color: #F0F0F0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.navbarmain{
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+}
+.navbar{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #B4C4AE;
+
+}
+.listnav{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    margin: 0 0 0 0 ;
+    list-style-type: none
+}
+.ListItem{
+   margin-right: 100px;
+   font-family:'Arial';
+    color:#37415a;
+    text-align:center; 
+    font-weight: 900;
+    text-decoration: none;
+    transition: .3s ease all;
+    
+    padding: 8px;
+    border-radius: 30%;
+}
+.ListItem:hover {
+    background-color:  #b630d7;
+}
+.info{
+    background-color: black;
+    align-self: center;
+    justify-self: center;
+    border: #B4C4AE 5px solid;
+    border-radius: 50px;
+    width: 900px;
+    height: 500px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    box-shadow: -6px 6px 16px #2E5339;
+    position: relative;
+}
+.imgs{
+    overflow: hidden;
+    height: 300px;
+    padding: 10px;
+    align-self: center;
+    margin-top: 52px;
+    border-radius: 5000px;
+
+    border-right:#b630d7 5px solid;
+    box-shadow:50px 1px 50px #b630d7;
+    transition: 10ms;
+    animation: beating 5ms 5ms infinite ;
+}
+.imgmine{
+    width: 450px;
+    position: relative;
+    z-index: 1;
+    top: 50px;
+    filter: grayscale(0.5);
+     
+    
+}
+.infointext{
+    text-align: center;
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+}
+.about{
+   
+    padding-top: 100px;
+    background: linear-gradient(45deg,#b630d7 ,#b9d6af);
+    border: #37415a 5px solid ;
+    filter: blur(10);
+}
+.strengthweak{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    padding: 0 100px 0 100px;
+}
+h3{
+    margin:  0;
+
+    padding: 10px;
+    text-align: center;
+}
+
+.contacts{
+
+    display: grid;
+   
+    
+    grid-template-columns: 1fr 1fr;
+}
+.icons{
+    padding: 25px;
+    width: 50px;
+    height: 50px;
+    align-self: center;
+    justify-self: center;
+}
+.changetext{
+    
+    width: 150px;
+    align-self: center;
+    justify-self: center;
+    animation: textchange infinite 5s ;
+}
+@keyframes textchange {
+    0%{
+        width: 0px;
+    }
+    100%{
+        width: 150px;
+    }
+}
+.allitems{
+    display: flex;
+    align-items:  center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-decoration: none;
+    background-color: #B4C4AE;
+
+}
+.allitems a {
+    color: white;
+    text-decoration: none;
+}
+.aboutme,.qualification,.skills,.strengthweak{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color:#B4C4AE;
+    padding: 50px;
+    border: #F0F0F0 1px solid;
+    border-radius: 90px;
+    box-shadow:10px 10px 10px #37415a ;
+    margin-top: 50px;
+    text-align: center;
+    
+}
+.aboutme h3{
+    rotate: 180deg;
+    transition: 15ms;
+}
+.aboutme:hover h3{
+    rotate: none;
+}
+.qualification:hover{
+    transform: scale(1.1);
+    
+}
+.skills:hover{
+    transform: scale(1.1);
+}
+.strengthweak:hover{
+    transform: scale(1.1);
+}
+.aboutme:hover{
+    transform: scale(1.1);
+}
+
+li{
+    text-decoration: none;
+}
+.footer{
+ height: 80px;
+ background-color: #b630d7;
+ overflow: hidden;
+}
+@keyframes beating {
+    0%{
+        visibility: hidden;
+    }
+    100%{
+        visibility: visible;
+    }
+}

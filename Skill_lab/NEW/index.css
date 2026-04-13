@@ -1,0 +1,16 @@
+.newm{
+    width: 100px;
+    overflow: hidden;
+    border-right: 1px black solid;
+    animation: newanin 5s infinite;
+    height: 20px;
+}
+@keyframes newanin {
+    0%{
+        width: 0px;
+    }
+    
+    100%{
+        width: 100px;
+    }
+}

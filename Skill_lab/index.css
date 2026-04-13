@@ -1,0 +1,47 @@
+#Nameof{
+    color: blue;
+}
+.container{
+    border: 1px solid red;
+    padding: 10px 20px 25px 10px;
+}
+.listnav{
+ display: grid;
+ grid-template-columns: 1fr 1fr 1fr;
+}
+.main{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+}
+.main2{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    justify-content: start;
+    
+}
+#imgs{
+    background-color: red;
+    width: 200px;
+    height: 150px;
+    margin-top: 10px;
+    justify-self: center;
+}
+#info{
+    background-color: blue;
+    width: 200px;
+    height: 150px;
+    margin-top: 10px;
+    justify-self: center;
+}
+#box{
+    background-color: green;
+    width: 200px;
+    height: 150px;
+    margin-top: 10px;
+    justify-self: center;}
+hr{
+    background-color: black;
+    font-weight: bold;
+}
